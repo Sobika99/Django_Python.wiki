@@ -1,1 +1,0 @@
-Here all screenshots regarding django project has been attached and the corresponding coding are listed in django_python repository. 
